@@ -233,7 +233,7 @@ export default function HomePage() {
               </div>
               <div className="awsq-meta-item">
                 <div className="awsq-meta-label">Dominio &amp; Ubicación</div>
-                <div className="awsq-meta-val">awsqconsole.info · Cartagena, Colombia</div>
+                <div className="awsq-meta-val">awsconsole.info · Cartagena, Colombia</div>
               </div>
             </div>
           </div>

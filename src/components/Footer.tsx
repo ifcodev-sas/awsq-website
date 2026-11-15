@@ -19,7 +19,7 @@ export function Footer() {
             <div style={{ fontSize: '12px', color: 'var(--awsq-text-muted)', lineHeight: '1.7' }}>
               <div><strong>Representante:</strong> Juan García</div>
               <div><strong>Email Oficial dLocal Go:</strong> <a href="mailto:awssidethequest@gmail.com" style={{ color: 'var(--awsq-orange-light)', textDecoration: 'none' }}>awssidethequest@gmail.com</a></div>
-              <div><strong>Dominio Corporativo:</strong> awsqconsole.info</div>
+              <div><strong>Dominio Corporativo:</strong> awsconsole.info</div>
               <div><strong>Ubicación:</strong> Cartagena, Colombia · Cobertura Internacional</div>
             </div>
           </div>

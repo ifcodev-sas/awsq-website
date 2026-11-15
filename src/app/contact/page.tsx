@@ -57,7 +57,7 @@ export default function ContactPage() {
 
               <div>
                 <div style={{ fontSize: '11px', color: 'var(--awsq-text-muted)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Dominio Corporativo</div>
-                <div style={{ fontWeight: '600', color: 'var(--awsq-text-primary)', marginTop: '2px' }}>awsqconsole.info</div>
+                <div style={{ fontWeight: '600', color: 'var(--awsq-text-primary)', marginTop: '2px' }}>awsconsole.info</div>
               </div>
 
               <div>
