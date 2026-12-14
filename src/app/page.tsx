@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
+import { AWSQ_COMPANY } from '@/lib/company';
 
 export default function HomePage() {
   return (
@@ -25,7 +26,7 @@ export default function HomePage() {
 
           <div className="awsq-hero-ctas">
             <a
-              href="https://awsq.console.quest.side.awsq-2.nodhus.com/login"
+              href={AWSQ_COMPANY.consoleUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="awsq-btn awsq-btn-primary"
@@ -160,9 +161,12 @@ export default function HomePage() {
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Diagnóstico de arquitectura y seguridad en AWS</li>
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Detección de sobrecostes y recomendaciones FinOps</li>
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Informe ejecutivo y técnico de vulnerabilidades</li>
-              <li className="awsq-feature-item"><span className="awsq-check">✓</span> Tiempo de entrega: 5 días hábiles</li>
+              <li className="awsq-feature-item"><span className="awsq-check">✓</span> Activación digital inmediata · Entrega en 5 días hábiles</li>
             </ul>
-            <Link href="/contact" className="awsq-btn awsq-btn-outline" style={{ width: '100%', boxSizing: 'border-box' }}>
+            <p className="awsq-plan-terms-note">
+              Pago único en USD (impuestos aplicables informados antes de confirmar). Entrega 100% digital.
+            </p>
+            <Link href="/contacto" className="awsq-btn awsq-btn-outline" style={{ width: '100%', boxSizing: 'border-box' }}>
               Solicitar Auditoría
             </Link>
           </div>
@@ -181,9 +185,12 @@ export default function HomePage() {
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Pruebas continuas de regresión y cobertura QA</li>
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Monitoreo 24/7 y telemetría de fallas en vivo</li>
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Consola de clientes con facturación desglosada</li>
-              <li className="awsq-feature-item"><span className="awsq-check">✓</span> Soporte técnico con SLA garantizado</li>
+              <li className="awsq-feature-item"><span className="awsq-check">✓</span> Activación digital en máximo 24 horas hábiles</li>
             </ul>
-            <Link href="/contact" className="awsq-btn awsq-btn-primary" style={{ width: '100%', boxSizing: 'border-box' }}>
+            <p className="awsq-plan-terms-note">
+              Suscripción mensual en USD (impuestos aplicables informados antes de confirmar). Cancelable en cualquier momento para futuros períodos.
+            </p>
+            <Link href="/contacto" className="awsq-btn awsq-btn-primary" style={{ width: '100%', boxSizing: 'border-box' }}>
               Contratar Plan Retainer
             </Link>
           </div>
@@ -202,7 +209,10 @@ export default function HomePage() {
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> Pruebas de estrés y pruebas de penetración periódicas</li>
               <li className="awsq-feature-item"><span className="awsq-check">✓</span> SLA de respuesta crítica menor a 2 horas</li>
             </ul>
-            <Link href="/contact" className="awsq-btn awsq-btn-outline" style={{ width: '100%', boxSizing: 'border-box' }}>
+            <p className="awsq-plan-terms-note">
+              Suscripción mensual en USD según propuesta aceptada (impuestos aplicables informados antes de confirmar). Activación digital progresiva acordada.
+            </p>
+            <Link href="/contacto" className="awsq-btn awsq-btn-outline" style={{ width: '100%', boxSizing: 'border-box' }}>
               Contactar Asesor Enterprise
             </Link>
           </div>
@@ -216,24 +226,24 @@ export default function HomePage() {
             <div className="awsq-badge-pill" style={{ marginBottom: '14px' }}>Verificación Comercial &amp; Cumplimiento</div>
             <h2 className="awsq-trust-title">Identidad Corporativa y Seguridad</h2>
             <p className="awsq-trust-desc">
-              <strong>AWSQ (Advanced Web Software &amp; Quality)</strong> opera bajo estrictos estándares internacionales de transparencia comercial y seguridad de la información. Nuestra plataforma está certificada para el procesamiento de pagos transfronterizos con pasarelas reguladas.
+              <strong>{AWSQ_COMPANY.legalName}</strong> ({AWSQ_COMPANY.brandFull}) opera legalmente en Colombia especializada en software, SaaS, hosting y cloud computing, cumpliendo los requisitos de comercio electrónico y pagos digitales.
             </p>
             <div className="awsq-trust-meta">
               <div className="awsq-meta-item">
-                <div className="awsq-meta-label">Razón Comercial</div>
-                <div className="awsq-meta-val">AWSQ - Advanced Web Software &amp; Quality</div>
+                <div className="awsq-meta-label">Razón Social</div>
+                <div className="awsq-meta-val">{AWSQ_COMPANY.legalName}</div>
               </div>
               <div className="awsq-meta-item">
-                <div className="awsq-meta-label">Representante Legal</div>
-                <div className="awsq-meta-val">Juan García</div>
+                <div className="awsq-meta-label">NIT / Documento</div>
+                <div className="awsq-meta-val">{AWSQ_COMPANY.nit}</div>
               </div>
               <div className="awsq-meta-item">
-                <div className="awsq-meta-label">Correo Oficial Verificado</div>
-                <div className="awsq-meta-val">awssidethequest@gmail.com</div>
+                <div className="awsq-meta-label">Domicilio y Dirección</div>
+                <div className="awsq-meta-val">{AWSQ_COMPANY.fullAddress}</div>
               </div>
               <div className="awsq-meta-item">
-                <div className="awsq-meta-label">Dominio &amp; Ubicación</div>
-                <div className="awsq-meta-val">awsconsole.info · Cartagena, Colombia</div>
+                <div className="awsq-meta-label">Contacto Oficial</div>
+                <div className="awsq-meta-val">{AWSQ_COMPANY.email} · {AWSQ_COMPANY.phone}</div>
               </div>
             </div>
           </div>
@@ -244,10 +254,10 @@ export default function HomePage() {
               Pagos 100% Protegidos
             </div>
             <div style={{ fontSize: '12px', color: 'var(--awsq-text-secondary)', marginBottom: '16px', lineHeight: '1.5' }}>
-              Transacciones cifradas bajo estándar PCI-DSS a través de dLocal Go, PayPal y Stripe.
+              Transacciones digitales procesadas a través de pasarelas autorizadas como dLocal Go conforme a nuestros términos comerciales.
             </div>
-            <Link href="/terms" className="awsq-btn awsq-btn-outline" style={{ fontSize: '12px', padding: '8px 16px' }}>
-              Consultar Políticas
+            <Link href="/terminos-y-condiciones" className="awsq-btn awsq-btn-outline" style={{ fontSize: '12px', padding: '8px 16px' }}>
+              Términos y Condiciones
             </Link>
           </div>
         </div>

@@ -34,6 +34,7 @@ html, body {
   font-family: var(--awsq-font);
   line-height: 1.6;
   min-height: 100vh;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -532,6 +533,7 @@ html, body {
   margin: 0 0 16px;
 }
 
+.awsq-legal-content ol,
 .awsq-legal-content ul {
   padding-left: 24px;
   margin: 0 0 16px;
@@ -539,6 +541,115 @@ html, body {
 
 .awsq-legal-content li {
   margin-bottom: 6px;
+}
+
+.awsq-legal-link {
+  color: var(--awsq-orange-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.awsq-legal-link:hover {
+  color: #ffffff;
+}
+
+.awsq-legal-meta-box {
+  background: rgba(11, 15, 25, 0.65);
+  border: 1px solid rgba(236, 114, 17, 0.3);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 0 0 28px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 24px;
+}
+
+.awsq-legal-meta-row {
+  font-size: 13px;
+  color: var(--awsq-text-secondary);
+}
+
+.awsq-legal-meta-row strong {
+  color: var(--awsq-text-primary);
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.awsq-legal-signoff {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--awsq-card-border);
+  font-size: 13px;
+  color: var(--awsq-text-secondary);
+  line-height: 1.7;
+}
+
+.awsq-plan-terms-note {
+  font-size: 12px;
+  color: var(--awsq-text-muted);
+  margin: -16px 0 20px;
+  line-height: 1.5;
+  border-top: 1px solid var(--awsq-card-border);
+  padding-top: 12px;
+}
+
+.awsq-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.awsq-mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--awsq-card-border);
+  color: var(--awsq-text-primary);
+  cursor: pointer;
+}
+
+.awsq-mobile-drawer {
+  display: none;
+  padding: 12px 24px 20px;
+  border-top: 1px solid var(--awsq-card-border);
+  background: rgba(11, 15, 25, 0.96);
+}
+
+.awsq-mobile-drawer.open {
+  display: block;
+}
+
+.awsq-mobile-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.awsq-mobile-nav-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: var(--awsq-text-secondary);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.awsq-mobile-nav-link:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--awsq-text-primary);
 }
 
 /* Footer */
@@ -588,6 +699,8 @@ html, body {
   border-top: 1px solid var(--awsq-card-border);
   padding-top: 24px;
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   justify-content: space-between;
   align-items: center;
   font-size: 12px;
@@ -601,6 +714,18 @@ html, body {
   .awsq-services-grid { grid-template-columns: 1fr; }
   .awsq-pricing-grid { grid-template-columns: 1fr; }
   .awsq-trust-banner { grid-template-columns: 1fr; }
+  .awsq-contact-grid { grid-template-columns: 1fr; }
   .awsq-footer-grid { grid-template-columns: 1fr 1fr; }
   .awsq-nav-links { display: none; }
+  .awsq-mobile-menu-btn { display: inline-flex; }
+}
+
+@media (max-width: 640px) {
+  .awsq-legal-container { padding: 36px 16px 64px; }
+  .awsq-legal-title { font-size: 26px; }
+  .awsq-legal-content { padding: 24px 18px; }
+  .awsq-legal-meta-box { grid-template-columns: 1fr; }
+  .awsq-trust-meta { grid-template-columns: 1fr; }
+  .awsq-footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .awsq-nav-actions .awsq-btn-outline { display: none; }
 }

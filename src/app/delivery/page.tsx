@@ -1,9 +1,10 @@
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
+import { AWSQ_COMPANY } from '@/lib/company';
 
 export const metadata = {
-  title: 'Política de Entrega y Prestación de Servicios | AWSQ - Advanced Web Software & Quality',
-  description: 'Tiempos de entrega, métodos de distribución digital y SLA de AWSQ (Advanced Web Software & Quality).',
+  title: 'Política de Entrega y Prestación de Servicios | AWSQ S.A.S.',
+  description: 'Tiempos de entrega, métodos de distribución digital y SLA de AWSQ S.A.S. (NIT 902130435-1).',
 };
 
 export default function DeliveryPage() {
@@ -15,7 +16,9 @@ export default function DeliveryPage() {
         <div className="awsq-legal-header">
           <div className="awsq-badge-pill">Distribución Digital y Tiempos de Entrega</div>
           <h1 className="awsq-legal-title">Política de Prestación y Entrega de Servicios Digitales</h1>
-          <div className="awsq-legal-updated">Última actualización: 10 de noviembre de 2026 · Versión 1.2</div>
+          <div className="awsq-legal-updated">
+            {AWSQ_COMPANY.legalName} — NIT {AWSQ_COMPANY.nit} · Última actualización: {AWSQ_COMPANY.updatedDate}
+          </div>
         </div>
 
         <article className="awsq-legal-content">
