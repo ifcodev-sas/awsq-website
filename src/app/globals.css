@@ -721,6 +721,8 @@ html, body {
 }
 
 @media (max-width: 640px) {
+  .awsq-brand-sub { display: none; }
+  .awsq-nav-actions .awsq-btn-primary { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
   .awsq-legal-container { padding: 36px 16px 64px; }
   .awsq-legal-title { font-size: 26px; }
   .awsq-legal-content { padding: 24px 18px; }
